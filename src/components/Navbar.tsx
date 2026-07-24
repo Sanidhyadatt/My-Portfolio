@@ -14,6 +14,7 @@ const navLinks: NavLink[] = [
   { name: "Experience", href: "#experience" },
   { name: "Skills", href: "#skills" },
   { name: "About", href: "#about" },
+  { name: "Recognition", href: "#guinness" },
   { name: "Contact", href: "#contact" },
 ];
 

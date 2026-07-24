@@ -10,6 +10,7 @@ import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import Skills from "@/components/Skills";
 import About from "@/components/About";
+import GuinnessWorldRecordSection from "@/components/GuinnessWorldRecordSection";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import AIFortuneCookie from "@/components/AIFortuneCookie";
@@ -64,6 +65,12 @@ export default function Home() {
           <div className="w-full">
             <div className="max-w-6xl mx-auto px-6 md:px-12">
               <About />
+            </div>
+          </div>
+          
+          <div className="w-full">
+            <div className="max-w-6xl mx-auto px-6 md:px-12">
+              <GuinnessWorldRecordSection />
             </div>
           </div>
           
